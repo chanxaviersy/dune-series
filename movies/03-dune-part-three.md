@@ -27,7 +27,7 @@ Nearly two decades after seizing the Imperium, Paul Atreides is a ruthless Emper
 - **Timothée Chalamet** as Paul Atreides / 飾 保羅·亞崔迪
 - **Zendaya** as Chani / 飾 契妮
 - **Jason Momoa** as Hayt (the ghola of Duncan Idaho) / 飾 海特（鄧肯·艾達荷的復活體）
-- **Florence Pugh** as Princess Irulan / 飾 伊魯蘭公主／皇后
+- **Florence Pugh** as Princess Irulan / 飾 伊魯蘭公主
 - **Rebecca Ferguson** as Lady Jessica / 飾 傑西卡夫人
 - **Isaach de Bankolé** as Farok / 飾 法洛克
 - **Charlotte Rampling** as Reverend Mother Mohiam / 飾 莫希安嬷嬷
