@@ -1,53 +1,57 @@
-# 沙丘 3 · Dune: Part Three (2026)
+# Dune: Part Three (2026)
 
-> 第三部 · 三部曲的完结篇
+> Part Three · the conclusion of the trilogy
+>
+> 第三部 · 三部曲完結篇
 
-## 基本信息
+## Basic Info / 基本資料
 
-| 项目 | 内容 |
+| Item / 項目 | Details / 內容 |
 | --- | --- |
-| 英文原名 | Dune: Part Three |
-| 上映年份 | 2026 |
-| 上映日期 | 国际：2026 年 12 月 16 日；北美：2026 年 12 月 18 日 |
-| 片长 | 待公布 |
-| 导演 | Denis Villeneuve |
-| 编剧 | Denis Villeneuve、Brian K. Vaughan |
-| 改编自 | Frank Herbert《沙丘之子》(Dune Messiah, 1969) |
-| 配乐 | Hans Zimmer |
-| 发行 | Warner Bros. Pictures / Legendary Pictures（中国由传奇东方发行） |
+| Title / 片名 | Dune: Part Three |
+| Release / 上映 | International: Dec 16, 2026 · North America: Dec 18, 2026 / 國際：2026 年 12 月 16 日 · 北美：2026 年 12 月 18 日 |
+| Runtime / 片長 | TBA / 待公布 |
+| Director / 導演 | Denis Villeneuve |
+| Screenplay / 編劇 | Denis Villeneuve, Brian K. Vaughan |
+| Based on / 改編自 | Frank Herbert's *Dune Messiah* (1969) / 《沙丘之子》 |
+| Music / 配樂 | Hans Zimmer |
+| Distributor / 發行 | Warner Bros. Pictures / Legendary Pictures (China: Legendary East / 中國：傳奇東方) |
 
-## 一句话介绍
+## In One Line / 一句話介紹
 
-距保罗·亚崔迪夺取帝国统治权近二十年后，他已成为冷酷的皇帝，必须面对自己统治带来的后果、旧盟友的回归、新的威胁与无处不在的背叛。
+Nearly two decades after seizing the Imperium, Paul Atreides is a ruthless Emperor who must face the consequences of his reign as old allies return, new threats emerge and betrayal lurks in every shadow.
+距保羅·亞崔迪奪取帝國統治權近二十年後，他已成冷酷皇帝，必須面對統治帶來的後果：舊盟友回歸、新威脅出現、背叛潛伏於每個陰影之中。
 
-## 主要演员
+## Main Cast / 主要演員
 
-- **Timothée Chalamet** 饰 保罗·亚崔迪 (Paul Atreides)
-- **Zendaya** 饰 契妮 (Chani)
-- **Jason Momoa** 饰 海特 (Hayt，邓肯·艾达荷的 ghola 复活体)
-- **Florence Pugh** 饰 伊鲁兰公主/皇后 (Princess Irulan)
-- **Rebecca Ferguson** 饰 杰西卡夫人 (Lady Jessica)
-- **Isaach de Bankolé** 饰 法洛克 (Farok)
-- **Charlotte Rampling** 饰 莫希安嬷嬷 (Reverend Mother Mohiam)
-- **Anya Taylor-Joy** 饰 厄莉亚·亚崔迪 (Alia Atreides)
-- **Robert Pattinson** 饰 斯凯特尔 (Scytale)
-- **Javier Bardem** 饰 史帝加 (Stilgar)
-- **Josh Brolin** 饰 格尼·哈勒克 (Gurney Halleck)
-- **Nakoa-Wolf Momoa** 饰 雷托二世 (Leto II Atreides)
-- **Ida Brooke** 饰 嘉妮玛 (Ghanima Atreides)
+- **Timothée Chalamet** as Paul Atreides / 飾 保羅·亞崔迪
+- **Zendaya** as Chani / 飾 契妮
+- **Jason Momoa** as Hayt (the ghola of Duncan Idaho) / 飾 海特（鄧肯·艾達荷的復活體）
+- **Florence Pugh** as Princess Irulan / 飾 伊魯蘭公主／皇后
+- **Rebecca Ferguson** as Lady Jessica / 飾 傑西卡夫人
+- **Isaach de Bankolé** as Farok / 飾 法洛克
+- **Charlotte Rampling** as Reverend Mother Mohiam / 飾 莫希安嬷嬷
+- **Anya Taylor-Joy** as Alia Atreides / 飾 厄莉亞·亞崔迪
+- **Robert Pattinson** as Scytale / 飾 斯凱特爾
+- **Javier Bardem** as Stilgar / 飾 史帝加
+- **Josh Brolin** as Gurney Halleck / 飾 格尼·哈勒克
+- **Nakoa-Wolf Momoa** as Leto II Atreides / 飾 雷托二世
+- **Ida Brooke** as Ghanima Atreides / 飾 嘉妮瑪
 
-## 官方剧情简介
+## Official Synopsis / 官方簡介
 
-> 距保罗·亚崔迪夺取帝国统治权近二十年后。如今身为冷酷皇帝的保罗，必须面对自己统治所带来的后果：旧盟友回归、可怕的新威胁出现，背叛潜伏在每个阴影之中。被帝国崩溃的幻象与失散爱人重现的可能性困扰，保罗被卷入一场波及帝国命运的阴谋，而契妮正处于谜团的中心。当敌人步步逼近，保罗必须直面权力的真正代价，以及他最珍视之人的命运。
+> Nearly two decades after Paul Atreides seized control of the Imperium. Now a ruthless Emperor, Paul must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.
+>
+> 距保羅·亞崔迪奪取帝國統治權近二十年後。如今身為冷酷皇帝，保羅必須面對統治的後果：舊盟友回歸、可怕的新威脅出現、背叛潛伏於每個陰影。被帝國崩潰的幻象與失散愛人重現的可能困擾，保羅被捲入一場龐大陰謀，而契妮正處於謎團中心。當敵人逼近，保羅必須直面權力的真正代價，以及他最珍視之人的命運。
 
-## 观看前须知
+## Before You Watch / 觀看前須知
 
-- 改编自第二本原著《沙丘之子》(Dune Messiah)，时间线跳跃约 20 年
-- 这是 Villeneuve 沙丘三部曲的最终章
-- 建议先看完前两部，且最好在影院 / IMAX 观看
+- Adapts the second novel, *Dune Messiah*; the timeline jumps about 20 years / 改編第二本原著，時間線跳躍約 20 年
+- The final chapter of Villeneuve's trilogy / 這是 Villeneuve 三部曲的最終章
+- Watch the first two films first; the cinema / IMAX experience is recommended / 建議先看前兩部，最好在影院／IMAX 觀看
 
-## 官方链接
+## Links / 官方連結
 
-- [华纳兄弟官网](https://www.warnerbros.com/movies/dune-part-three)
-- [官方电影网站](https://www.dunemovie.com/)
+- [Warner Bros. official page](https://www.warnerbros.com/movies/dune-part-three)
+- [Official movie site](https://www.dunemovie.com/)
 - [IMDb](https://www.imdb.com/title/tt31378509/)

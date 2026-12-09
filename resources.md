@@ -1,37 +1,50 @@
-# 延伸资料 · Resources
+# Resources
 
-## 原著小说（Frank Herbert）
+> Extra material for Dune fans.
+>
+> 《沙丘》延伸資料。
 
-| 中译名 | 英文名 | 年份 | 对应电影 |
+## Source Novels / 原著小說 (Frank Herbert)
+
+| English / 英文 | Chinese / 中文 | Year / 年份 | Covered by / 對應電影 |
 | --- | --- | --- | --- |
-| 沙丘 | Dune | 1965 | 沙丘 1 + 沙丘 2 |
-| 沙丘之子 | Dune Messiah | 1969 | 沙丘 3 |
-| 沙丘之子（续） | Children of Dune | 1976 | — |
+| *Dune* | 《沙丘》 | 1965 | Dune + Dune: Part Two |
+| *Dune Messiah* | 《沙丘之子》／《沙丘救世主》 | 1969 | Dune: Part Three |
+| *Children of Dune* | 《沙丘之子》（續） | 1976 | — |
 
-> 中文版常见译名为《沙丘》《沙丘救世主》/《沙丘之子》等，购买时注意出版社差异。
+> Chinese editions use different translated titles depending on the publisher; check before buying.
+> 中文版譯名因出版社而異，購買前請留意。
 
-## 其他影视改编
+## Other Adaptations / 其他影視改編
 
-- **《沙丘》(1984)**：David Lynch 执导，风格独特，与原作差异较大
-- **《沙丘》(2000) /《沙丘之子》(2003)**：Syfy 电视迷你剧
-- **《沙丘》(2021) /《沙丘 2》(2024) /《沙丘 3》(2026)**：Denis Villeneuve 三部曲（本仓库重点）
+- **Dune (1984)** — directed by David Lynch; distinctive style, quite different from the novel
+  **《沙丘》(1984)** — David Lynch 執導，風格獨特，與原著差異較大
+- **Dune (2000) / Children of Dune (2003)** — Syfy TV miniseries
+  **《沙丘》(2000) /《沙丘之子》(2003)** — Syfy 電視迷你劇
+- **Dune (2021) / Dune: Part Two (2024) / Dune: Part Three (2026)** — Denis Villeneuve trilogy (focus of this repo)
+  **《沙丘》三部曲** — Denis Villeneuve 執導（本倉庫重點）
 
-## 官方网站与数据库
+## Official Sites & Databases / 官方網站與資料庫
 
-- [官方电影网站 dunemovie.com](https://www.dunemovie.com/)
-- [华纳兄弟 · Dune: Part Three](https://www.warnerbros.com/movies/dune-part-three)
+- [Official movie site · dunemovie.com](https://www.dunemovie.com/)
+- [Warner Bros. · Dune: Part Three](https://www.warnerbros.com/movies/dune-part-three)
 - [IMDb](https://www.imdb.com/)
 - [Box Office Mojo](https://www.boxofficemojo.com/)
 - [The Numbers](https://www.the-numbers.com/)
-- [维基百科 · Dune (franchise)](https://en.wikipedia.org/wiki/Dune_(franchise))
+- [Wikipedia · Dune (franchise)](https://en.wikipedia.org/wiki/Dune_(franchise))
 
-## 相关纪录片 / 幕后（可选）
+## Behind the Scenes & Soundtracks / 幕後與原聲
 
-- 《Dune: The Making of a Blockbuster》等幕后纪录片
-- Hans Zimmer 三部曲原声专辑，可在流媒体收听
+- Behind-the-scenes documentaries on the making of the films
+  電影幕後製作紀錄片
+- Hans Zimmer's trilogy soundtracks, available on streaming platforms
+  Hans Zimmer 三部曲原聲專輯，可於串流平台收聽
 
-## 观影小贴士
+## Viewing Tips / 觀影貼士
 
-- 建议顺序：沙丘 1 → 沙丘 2 → 沙丘 3
-- 影院 IMAX 体验最佳，尤其沙虫与沙漠场景
-- 第三部时间线跳跃约 20 年，看前可回顾第二部结尾
+- Order: Dune → Dune: Part Two → Dune: Part Three
+  次序：沙丘 1 → 沙丘 2 → 沙丘 3
+- IMAX is the best experience, especially for the worm and desert scenes
+  影院 IMAX 體驗最佳，尤其沙蟲與沙漠場景
+- Part Three jumps about 20 years, so revisit the ending of Part Two first
+  第三部時間線跳躍約 20 年，觀看前可重溫第二部結尾
