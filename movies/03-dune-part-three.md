@@ -10,8 +10,8 @@
 | --- | --- |
 | Title / 片名 | Dune: Part Three · HK: 《沙丘瀚戰：第三章》 / 香港片名《沙丘瀚戰：第三章》 |
 | Release / 上映 | International: from Dec 16, 2026 · Hong Kong: mid-December 2026 (see cinemas) · North America: Dec 18, 2026 / 國際：2026 年 12 月 16 日起 · 香港：2026 年 12 月中旬（以戲院為準） · 北美：2026 年 12 月 18 日 |
-| Runtime / 片長 | ~2h 30m per cinema listings (not final) / 約 2 小時 30 分（戲院資料，未確定） |
-| Rating / 級別 | IIA (not suitable for children) per HK listings / 香港戲院資料顯示 IIA 級 |
+| Runtime / 片長 | 2h 30m (150 min, confirmed) / 2 小時 30 分（已確認） |
+| Rating / 級別 | PG-13 (North America) · IIA (Hong Kong) / 北美 PG-13 · 香港 IIA 級 |
 | Director / 導演 | Denis Villeneuve / 丹尼斯·維爾諾夫 |
 | Screenplay / 編劇 | Denis Villeneuve, Brian K. Vaughan |
 | Based on / 改編自 | Frank Herbert's *Dune Messiah* (1969) / 《沙丘之子》 |
@@ -53,9 +53,17 @@ Nearly two decades after seizing the Imperium, Paul Atreides is a ruthless Emper
 - Watch the first two films first / 建議先看前兩部
 - The prequel series *Dune: Prophecy* (*沙丘：預言*) is set 10,000 years earlier and is not needed to follow the films / 前傳劇集《沙丘：預言》設定在一萬年前，未看亦不影響理解電影主線
 
+## Reception / 評價
+
+- Rotten Tomatoes: 78% (247 reviews) · Metacritic: 67/100 (51 critics) as of Dec 17, 2026 / 截至 2026 年 12 月 17 日:爛番茄 78%（247 篇評論）、Metacritic 67 分（51 位影評人）
+- Critics consensus: a sobering, contemplative conclusion that pays off Herbert's subversion of the hero's journey, though some found it emotionally cold / 影評共識:沉思式收尾、延續赫伯特對英雄旅程的解構，但部分評論認為情感較為冷漠
+- Opening-weekend forecasts: about US$85–105M in North America, likely a franchise record / 開畫週末預測:北美約 8,500 萬至 1.05 億美元，或創系列新高
+- Opens the same weekend as *Avengers: Doomsday* (fans nicknamed it "Dunesday"); Part Three holds the IMAX screens / 與《復仇者聯盟：末日崛起》同日開畫（網民稱「Dunesday」），第三部保有 IMAX 銀幕
+
 ## Links / 官方連結
 
 - [Warner Bros. official page](https://www.warnerbros.com/movies/dune-part-three)
 - [Official movie site](https://www.dunemovie.com/)
 - [IMDb](https://www.imdb.com/title/tt31378509/)
+- [Rotten Tomatoes](https://www.rottentomatoes.com/m/dune_part_three) · [Metacritic](https://www.metacritic.com/movie/dune-part-three/)
 - [HK01 · 《沙丘瀚戰：第三章》入場前懶人包](https://www.hk01.com/%E9%9B%BB%E5%BD%B1/60415278/)

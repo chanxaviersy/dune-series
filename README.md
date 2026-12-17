@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | [Dune](movies/01-dune-2021.md) | 2021 | 2h 35m | Denis Villeneuve | *Dune* (first half) |
 | [Dune: Part Two](movies/02-dune-part-two.md) | 2024 | 2h 46m | Denis Villeneuve | *Dune* (second half) |
-| [Dune: Part Three](movies/03-dune-part-three.md) | 2026 | TBA | Denis Villeneuve | *Dune Messiah* |
+| [Dune: Part Three](movies/03-dune-part-three.md) | 2026 | 2h 30m | Denis Villeneuve | *Dune Messiah* |
 
 ---
 
@@ -20,7 +20,7 @@
 | --- | --- | --- | --- | --- |
 | [沙丘瀚戰](movies/01-dune-2021.md) | 2021 | 2 小時 35 分 | Denis Villeneuve | 《沙丘》(Dune) 前半部 |
 | [沙丘瀚戰：第二章](movies/02-dune-part-two.md) | 2024 | 2 小時 46 分 | Denis Villeneuve | 《沙丘》(Dune) 後半部 |
-| [沙丘瀚戰：第三章](movies/03-dune-part-three.md) | 2026 | 待定 | Denis Villeneuve | 《沙丘之子》(Dune Messiah) |
+| [沙丘瀚戰：第三章](movies/03-dune-part-three.md) | 2026 | 2 小時 30 分 | Denis Villeneuve | 《沙丘之子》(Dune Messiah) |
 
 > Hong Kong cinema titles: 《沙丘瀚戰》(2021) · 《沙丘瀚戰：第二章》(2024) · 《沙丘瀚戰：第三章》(2026)
 >
